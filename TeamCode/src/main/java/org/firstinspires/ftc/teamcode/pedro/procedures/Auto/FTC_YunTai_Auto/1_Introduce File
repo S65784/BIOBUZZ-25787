@@ -1,0 +1,30 @@
+Shaw Lu's Code Preperatble
+AutoLogic：安排长路线的动作顺序，包括走哪一段、何时等待、射球和升降铲板。
+
+AutoPortCheck：检查电机端口是否符合程序预期。
+
+AutoRed1rudongdown.java：这个文件包含下面两个类，不是两个独立文件。
+
+AutoRed1rudongdown：Down 短路线的入口，定义起点、终点和固定航向。
+
+RudongLineAuto：Up 和 Down 共用的底盘控制、停车记录和停机保护代码。
+
+AutoRed1rudongup：Up 短路线的入口，定义起点、终点、反向切线航向和到点后等待 500 毫秒。
+
+BioBuzzAuto：驾驶站上 Auto Solo 的程序入口，负责执行六段长路线。
+
+IntakeShooterTest：单独测试进球机构和射手，不执行自动路线。
+
+ParkPose：保存和读取停车坐标，并提供根据镜像参数判断红蓝的功能。
+
+ParkRecorder：确认车辆停稳后，把 Pinpoint 实测的坐标和航向交给 ParkPose 保存。
+
+PinpointCheck：在驾驶站显示 Pinpoint 坐标和航向，不驱动电机。
+
+Pinpoint交接.md：说明如何标定场地坐标，以及怎样把停车坐标交给手动程序。
+
+README.md：记录接线、配置和上车前的标定步骤。
+
+RobotConfig：集中设置硬件名称、电机方向、底盘控制参数和标定保护。
+
+Route：存放 Auto Solo 六段路线的坐标、曲线控制点和航向。
